@@ -1,6 +1,6 @@
 # Welcome to Apitally 👋
 
-Apitally is a simple API monitoring & analytics tool that provides intuitive dashboards with real-time metrics, request logs, and alerts. It's super easy to set up — just add a few lines of code to your project.
+Apitally is a simple API monitoring and analytics tool that provides intuitive dashboards with metrics, logs, traces, and alerts. It's super easy to set up — just add a few lines of code to your project.
 
 Learn more on our 🌎 [website](https://apitally.io) or check out the 📚 [documentation](https://docs.apitally.io).
 
@@ -8,15 +8,27 @@ Learn more on our 🌎 [website](https://apitally.io) or check out the 📚 [doc
 
 ### API analytics
 
-Get actionable usage and performance insights about your API, each endpoint and individual API consumers, allowing you to make informed, data-driven engineering and product decisions.
+Track traffic, error and performance metrics for your API, each endpoint and
+individual API consumers, allowing you to make informed, data-driven engineering
+and product decisions.
 
-### Request logging
+### Request logs
 
-Drill down from insights to individual requests or use powerful filtering to understand exactly how consumers have interacted with your API. Take troubleshooting and customer support for your API to the next level.
+Drill down from insights to individual API requests or use powerful search and filters to
+find specific requests. View correlated application logs and traces for a complete picture
+of each request, making troubleshooting faster and easier.
 
-### API monitoring & alerting
+### Error tracking
 
-Get notified immediately if something isn't right, so you can address it before it impacts consumers. Whether it's downtime, traffic spikes, errors or performance issues, Apitally has you covered.
+Understand which validation rules in your endpoints cause client errors. Capture
+error details and stack traces for 500 error responses, and have them linked to
+Sentry issues automatically.
+
+### API monitoring & alerts
+
+Get notified immediately if something isn't right using custom alerts, synthetic
+uptime checks and heartbeat monitoring. Alert notifications can be delivered via
+email, Slack and Microsoft Teams.
 
 ## Supported web frameworks
 
@@ -37,11 +49,14 @@ Get notified immediately if something isn't right, so you can address it before 
 🔗 [SDK for Node.js](https://github.com/apitally/apitally-js)
 
 - Express
-- NestJS
 - Fastify
-- Koa
-- Hono
+- NestJS
 - AdonisJS
+- Hono
+- H3
+- Elysia
+- Koa
+- hapi
 
 ### Go
 
@@ -63,3 +78,10 @@ Get notified immediately if something isn't right, so you can address it before 
 🔗 [SDK for .NET](https://github.com/apitally/apitally-dotnet)
 
 - ASP.NET Core
+
+### Cloudflare Workers
+
+🔗 [SDK for Cloudflare Workers](https://github.com/apitally/apitally-js-serverless) / [SDK for Cloudflare Python Workers](https://github.com/apitally/apitally-py-serverless)
+
+- Hono
+- FastAPI
