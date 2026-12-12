@@ -6,8 +6,8 @@ Do not report security vulnerabilities through public GitHub issues, discussions
 
 Report vulnerabilities privately in one of these ways:
 
-- Use the "Report a vulnerability" button on the Security tab of the affected repository.
 - Send an email to [security@apitally.io](mailto:security@apitally.io).
+- For the SDKs and the CLI, use the "Report a vulnerability" button on the Security tab of the affected repository.
 
 Reports should include:
 
